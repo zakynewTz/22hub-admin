@@ -274,7 +274,7 @@ http.createServer(async (req, res) => {
     // Serve the owner dashboard at the site root. Authentication still happens
     // through the protected /admin/* API endpoints after the page loads.
     if (req.method === 'GET' && (url.pathname === '/' || url.pathname === '/admin.html')) {
-      const htmlPath = path.join(__dirname, 'admin.html');
+      const htmlPath = path.join(__dirname, 'public', 'admin.html');
       const html = fs.readFileSync(htmlPath);
       res.writeHead(200, {
         'content-type': 'text/html; charset=utf-8',
