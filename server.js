@@ -602,7 +602,7 @@ const routes = {
 
     try {
       const r = await fetch(
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent',
+        'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',
         {
           method: 'POST',
           headers: {
@@ -669,7 +669,7 @@ const routes = {
       return send(res, 200, {
         ok: true,
         answer,
-        model: 'gemini-2.5-flash-lite',
+        model: 'gemini-3.5-flash-lite',
         usage: data.usageMetadata || null
       });
 
